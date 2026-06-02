@@ -6,14 +6,14 @@ Built specifically for the Pharos Agent Center Skill Builder Campaign, this skil
 
 ---
 
-## 🚀 Features
+##  Features
 1. **Dynamic Compilation:** The agent compiles the Solidity contract on the fly using `solc`, allowing for custom token names and symbols.
 2. **Compliant by Design:** The deployed contract overrides standard transfer functions. Tokens can only be transferred to wallets that have been explicitly "whitelisted" by the owner.
 3. **ZK-KYC Simulation:** The agent can interact with the deployed contract to whitelist new investors, simulating a compliance approval flow.
 
 ---
 
-## 🛠️ Installation & Setup
+##  Installation & Setup
 
 1. **Install via npx (for Claude Code, OpenClaw, Codex):**
    ```bash
@@ -36,18 +36,18 @@ Built specifically for the Pharos Agent Center Skill Builder Campaign, this skil
 
 ---
 
-## 🌐 RPC Authentication (ZAN Node)
+## RPC Authentication (ZAN Node)
 
 The public Pharos testnet RPC requires an API key for programmatic access (deployments). We highly recommend using **ZAN** for a stable connection.
 
 Please refer to the official Pharos documentation for a quick guide on setting up your free ZAN RPC endpoint:
-👉 [Pharos Docs: ZAN RPC Setup](https://docs.pharos.xyz/tooling-and-infrastructure/rpc/zan)
+ [Pharos Docs: ZAN RPC Setup](https://docs.pharos.xyz/tooling-and-infrastructure/rpc/zan)
 
 Once you have your HTTPS URL, paste it into your `.env` file as `PHAROS_TESTNET_RPC`.
 
 ---
 
-## 🤖 Usage Examples
+##  Usage Examples
 
 Once installed, simply ask your AI agent in natural language:
 
@@ -61,5 +61,5 @@ Once installed, simply ask your AI agent in natural language:
 
 ---
 
-## 📄 License
+##  License
 MIT
